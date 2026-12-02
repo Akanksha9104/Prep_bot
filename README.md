@@ -1,4 +1,4 @@
-# 🤖 PrepBot – AI Based Mock Interview System
+# 🤖 PrepBot – AI Based Mock Interview System.
 
 PrepBot is an AI-powered mock interview platform designed to help students practice interviews, improve communication skills and gain confidence through AI-generated interview questions and evaluations.
 
